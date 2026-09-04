@@ -1,0 +1,15 @@
+**Play**
+* [[Home]]
+* [[Install]]
+* [[Playtest]]
+* [[In game]]
+* [[Features]]
+* [[Commands]]
+* [[Privacy]]
+
+**Project**
+* [[Roadmap]]
+* [[Contributing]]
+* [Issues](https://github.com/rot-tools/Rot-Client/issues)
+* [Discussions](https://github.com/rot-tools/Rot-Client/discussions)
+* [Discord](https://discord.gg/8UpMfvZugq)
