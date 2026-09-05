@@ -8,6 +8,7 @@
 * [[Privacy]]
 
 **Project**
+* [[Community]]
 * [[Roadmap]]
 * [[Contributing]]
 * [Issues](https://github.com/rot-tools/Rot-Client/issues)

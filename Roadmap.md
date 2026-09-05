@@ -1,6 +1,6 @@
 # Roadmap
 
-This page is the **public** status board. GitHub Projects is a separate tab and is created only when the Rot Tools GitHub login has `project` scope.
+This page is the **public** status board. GitHub Projects (`@rot-tools` project **#1**) is the private maintainer kanban: rename the untitled board to **Rot Client**, then use statuses Planned / In Progress / Ready for Runtime Test / Complete. The GitHub CLI needs `read:project` and `project` scopes to edit that board from a terminal.
 
 The detailed living plan is a local Excel workbook plus Obsidian notes. Those are not published. Repo files `README.md` and `docs/PROJECT_STATE.md` are summaries.
 

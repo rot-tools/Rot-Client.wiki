@@ -28,6 +28,7 @@ These pages are the public player guide. Source of truth for code is the [reposi
 | [[Commands]] | `/rot` |
 | [[Privacy]] | What stays on your machine |
 | [[Contributing]] | `development` vs `main` |
+| [[Community]] | Q&A, Ideas, and the other Discussion categories |
 | [[Roadmap]] | Honest public status |
 
 [Discord](https://discord.gg/8UpMfvZugq) · [Issues](https://github.com/rot-tools/Rot-Client/issues) · [Discussions](https://github.com/rot-tools/Rot-Client/discussions) · [README](https://github.com/rot-tools/Rot-Client#readme)
