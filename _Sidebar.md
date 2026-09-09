@@ -1,5 +1,6 @@
 **Play**
 * [[Home]]
+* [[Which JAR]]
 * [[Install]]
 * [[Playtest]]
 * [[In game]]

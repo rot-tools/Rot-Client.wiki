@@ -11,7 +11,7 @@ The command root is `/rot`. Legacy aliases `/rotclient`, `/miningtracker`, `/Min
 | `/rot session ...` | Pause, resume, reset, copy, or save Current Session |
 | `/rot history ...` | List, open, copy, or delete history records |
 | `/rot slayer ...` | Slayer status, stats, and carry list |
-| `/rot autoclicker ...` | Auto Clicker item whitelist |
+| `/rot autoclicker ...` | Auto Clicker item whitelist (Rot Client+) |
 | `/rot fortune auto\| <material>` | Material Fortune input |
 
 Gemstones are selected from the searchable UI, not from `/rot target`.

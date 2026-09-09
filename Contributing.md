@@ -4,7 +4,7 @@ Public development is [rot-tools/Rot-Client](https://github.com/rot-tools/Rot-Cl
 
 | Branch | Purpose |
 | --- | --- |
-| `development` | Integration. Feature work merges here. Playtest JAR publishes from here. |
+| `development` | Integration. Feature work merges here. Both playtest JARs publish from here. |
 | `main` | Stable, tested releases only |
 | `feature/<name>` / `fix/<name>` | One task, branched from `development` |
 
@@ -15,8 +15,8 @@ See [docs/BRANCHING.md](https://github.com/rot-tools/Rot-Client/blob/development
 Java 25, Fabric Loader `0.19.3`, Fabric API `0.155.2+26.2`. Use the Gradle wrapper.
 
 ```powershell
-.\gradlew.bat test --rerun-tasks --console=plain
-.\gradlew.bat compileClientJava --console=plain
+.\gradlew.bat test testPlus --rerun-tasks --console=plain
+.\gradlew.bat compileClientJava compilePlusJava compilePlusClientJava --console=plain
 git diff --check
 .\gradlew.bat clean build --console=plain
 ```
