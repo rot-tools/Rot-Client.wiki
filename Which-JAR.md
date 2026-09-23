@@ -1,40 +1,15 @@
 # Which JAR?
 
-This repository builds **two** Fabric mods from the same source. They share
-package `fi.rotclient`, author Rot Tools, icon, version `2.0.1+mc26.2`, and
-the `/rot` command. They must not be **enabled** at the same time (each
-`breaks` the other). You can keep both files in a Prism `mods/` folder and
-enable the one you want.
+Rot Client **Lite** (`rotclient`) and Rot Client+ (`rotclientplus`) are separate Fabric editions built from one repository. They share the `/rot` dashboard and many HUD, QoL, mining, and session features. **Enable only one edition** in an instance; they declare a mutual break. Match the JAR's Minecraft suffix to the instance version. See [[Playtest]] for downloads.
 
-| Edition | Display name | Fabric id | File | Catalog |
-| --- | --- | --- | --- | --- |
-| Legit | Rot Client | `rotclient` | `RotClient-2.0.1+mc26.2.jar` | **110** HUD / QoL parents |
-| Automation | Rot Client+ | `rotclientplus` | `RotClientPlus-2.0.1+mc26.2.jar` | **131** parents (current full client) |
+| Minecraft | Lite | Plus |
+| --- | --- | --- |
+| 26.1.2 | `RotClient-2.1.0+mc26.1.2.jar` | Not distributed |
+| 26.2 | `RotClient-2.0.1+mc26.2.jar` | `RotClientPlus-2.0.1+mc26.2.jar` |
+| 26.3 | `RotClient-2.0.1+mc26.3.jar` | `RotClientPlus-2.0.1+mc26.3.jar` |
 
-Skip `-sources.jar`, `-javadoc.jar`, and `-dev-unsigned.jar`. Verify
-`SHA256SUMS.txt` when you download from GitHub.
+The current 26.2/26.3 catalog has **83 Lite** and **135 Plus** parent modules. The entire Dungeons catalog group is temporarily Plus-only, including the full dungeon runtime and puzzle logic. Trajectories, World Scanner, Diana, Mob Highlight, Auto Sprint, Experiment Solver, terminal simulator, and other reviewed assists are also Plus-only. Lite retains some inert compatibility classes and some shared policies; the [release audit](https://github.com/rot-tools/Rot-Client/blob/development/docs/MODRINTH_LITE_RELEASE.md) explains why Lite is still **not approved for public Modrinth or CurseForge submission**. Do not interpret a hidden catalog option as proof that no related code remains in the JAR.
 
-## Rot Client (legit)
+Plus has additional opt-in automation and visual assists. Its settings use `rotclient-plus.json`. Do not use features that violate the rules of the server you play on.
 
-Use this when you want overlays, HUDs, waypoints, visual ESP, trackers, Term
-Sim, World Scanner, puzzle/terminal **overlays**, Storage/Inventory, Custom
-Scoreboard, Fullbright, loadouts, and wardrobe/pet **keybinds**. Automation
-and cheat code is **not in the bytecode**.
-
-## Rot Client+ (automation)
-
-This is the previous 131-module client. Clickers, Free Camera, Inventory Walk,
-auto terminals, Farm Keys, and the other cheat-tagged options stay **opt-in
-and off by default**. Do not use those features on Hypixel.
-
-Plus settings persist in `rotclient-plus.json` so switching JARs in the same
-instance does not mix cheat toggles into the legit `rotclient.json`.
-
-## Playtest and releases
-
-Each green push to `development` replaces the
-[playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest)
-pre-release with **both** JARs and `SHA256SUMS.txt`. Versioned GitHub
-Releases do the same.
-
-Repo copy: [docs/WHICH_JAR.md](https://github.com/rot-tools/Rot-Client/blob/development/docs/WHICH_JAR.md).
+Skip `-sources.jar`, `-javadoc.jar`, and development JARs. Check the release's `SHA256SUMS.txt` after download.

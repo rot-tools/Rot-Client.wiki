@@ -1,17 +1,11 @@
-# Playtest
+# Playtest downloads
 
-Testers download a ready JAR. You do not need Git or Gradle.
+| Minecraft | GitHub pre-release | Editions | Validation |
+| --- | --- | --- | --- |
+| 26.1.2 | [playtest-26.1.2](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2) | Lite only | Automated build and edition checks passed; Minecraft gameplay test pending. |
+| 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
+| 26.3 | [playtest-26.3](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3) | Lite and Plus | Automated build, edition checks, and startup smoke tests passed; in-world gameplay test pending. |
 
-Each green push to `development` replaces the [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) pre-release with **both** playable JARs and `SHA256SUMS.txt`.
+Each release includes playable JARs and `SHA256SUMS.txt`. Download **one edition for your exact Minecraft version**, verify its checksum, and enable only that edition in Prism. The rolling 26.2 `playtest` assets are replaced after green pushes to `development`; the version-specific releases have their own tags.
 
-1. Open [Latest playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest).
-2. Download **one**:
-   - `RotClient-2.0.1+mc26.2.jar` — HUD / QoL
-   - `RotClientPlus-2.0.1+mc26.2.jar` — full client with opt-in automation
-3. Skip `-sources.jar`. Put the file in `mods/`. Enable only one JAR.
-
-See [[Which JAR]] if you are unsure.
-
-The same pair is attached as artifact `RotClient-playable` on the matching green [Build](https://github.com/rot-tools/Rot-Client/actions/workflows/build.yml) run if you need a specific commit.
-
-A green build proves packaging. It does not prove every in-game option is runtime-complete. Report playtest findings in [Discord](https://discord.gg/8UpMfvZugq) or [Discussions](https://github.com/rot-tools/Rot-Client/discussions).
+Please test startup, dashboard, old-profile migration, HUD controls, reconnect, restart, and any feature you use. Compare Plus-only controls with Lite's catalog. A green build is packaging evidence, not proof that all gameplay works or that Lite is ready for public Modrinth or CurseForge publication. Report findings in [Discussions](https://github.com/rot-tools/Rot-Client/discussions).

@@ -1,31 +1,18 @@
 # Install
 
-**Requires** Minecraft `26.2`, Java `25`, [Fabric Loader](https://fabricmc.net/use/) `0.19.3` or newer, and [Fabric API](https://modrinth.com/mod/fabric-api) `0.155.2+26.2`. [Mod Menu](https://modrinth.com/mod/modmenu) is optional.
+Use Java 25, a Fabric Loader for your Minecraft version, and the matching Fabric API. [Mod Menu](https://modrinth.com/mod/modmenu) is optional. Download the JAR from [[Playtest]] for the **exact** Minecraft version in your instance. Do not rename a JAR for another version.
 
-Pick **one** edition. See [[Which JAR]]. Both files can sit in `mods/`; enable only one. They `breaks` each other if both load. Skip `-sources.jar`. Remove any legacy MiningTracker JAR.
+| Minecraft | Lite | Plus | Fabric API used in test instance |
+| --- | --- | --- | --- |
+| 26.1.2 | `RotClient-2.1.0+mc26.1.2.jar` | No distributed build | `0.155.3+26.1.2` |
+| 26.2 | `RotClient-2.0.1+mc26.2.jar` | `RotClientPlus-2.0.1+mc26.2.jar` | `0.155.2+26.2` |
+| 26.3 | `RotClient-2.0.1+mc26.3.jar` | `RotClientPlus-2.0.1+mc26.3.jar` | `0.160.5+26.3` |
 
-| File | What it is |
-| --- | --- |
-| `RotClient-2.0.1+mc26.2.jar` | **Rot Client** — HUD and QoL. No automation bytecode. |
-| `RotClientPlus-2.0.1+mc26.2.jar` | **Rot Client+** — same client plus opt-in automation. |
+1. Back up the instance and remove any legacy MiningTracker JAR.
+2. Download the correct playable JAR and check it against the release's `SHA256SUMS.txt`. Skip source and development JARs.
+3. Put it in the instance `mods/` folder. Lite and Plus cannot be active together; disable one in Prism if both files are present.
+4. Start the instance and open the dashboard with **Right Shift** or `/rot`.
 
-## Testers
+Supported legacy MiningTracker configuration can be migrated on first launch. Do not copy private runtime configuration or session files into the source repository.
 
-See [[Playtest]]. You do not need to compile.
-
-## From a playtest JAR
-
-1. Open [Latest playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest).
-2. Download the edition you want. Skip `-sources.jar`. Check `SHA256SUMS.txt` if you want.
-3. Copy it into the instance `mods/` folder.
-4. Enable only one Rot Tools JAR. Remove any MiningTracker JAR.
-
-## From source
-
-1. Clone [rot-tools/Rot-Client](https://github.com/rot-tools/Rot-Client) and check out `development`.
-2. Build with the wrapper: `.\gradlew.bat build`
-3. Copy `RotClient-2.0.1+mc26.2.jar` and/or `RotClientPlus-2.0.1+mc26.2.jar` from `build/libs/` into `mods/`. Enable only one.
-
-Rot Tools can migrate supported legacy MiningTracker config on first launch. Back up the instance first. Never commit runtime config or session files.
-
-Java 25 is required. The Gradle wrapper provisions the toolchain even if `JAVA_HOME` points elsewhere.
+To build from source, check out `release/26.1.2`, `development`, or `port/26.3` for the corresponding Minecraft target, then run `.\gradlew.bat clean build` with Java 25.

@@ -1,37 +1,24 @@
 # Rot Client
 
-Made by **Rot Tools**. A client-side Fabric companion for Hypixel SkyBlock: one dashboard for quality-of-life modules, Visuals, mining, and sessions.
+Made by **Rot Tools**. A client-side Fabric companion for Hypixel SkyBlock, with one dashboard for HUD, quality-of-life, mining, and session tools. Rot Client is not affiliated with or approved by Hypixel.
 
-Built for Minecraft `26.2`. Rot Client is **not** affiliated with, endorsed by, or approved by Hypixel.
+Three Minecraft targets have separate playtest downloads. The 26.1.2 target has a Lite JAR only; 26.2 and 26.3 each have Lite and Plus JARs. Choose the download matching your Minecraft version from [[Playtest]], and enable only one Rot Client edition at a time.
 
-`2.0.1+mc26.2` is a public checkpoint, not a finished 2.0 release. The repo ships **two** JARs. See [[Which JAR]]. Rot Client+ automation (clickers, scanners, dungeon helpers, Free Camera) is **opt-in and off by default**. Do not use those features on Hypixel.
-
-## Play right now
-
-1. Install Fabric Loader `0.19.3+` and Fabric API `0.155.2+26.2` on Minecraft `26.2`.
-2. Open the [latest playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) and download **one** edition:
-   - `RotClient-2.0.1+mc26.2.jar` — HUD / QoL (no automation bytecode)
-   - `RotClientPlus-2.0.1+mc26.2.jar` — full client including opt-in automation
-3. Put that file in your instance `mods/` folder. Both files may sit there; **enable only one**. Remove any legacy MiningTracker JAR.
-4. In game, press **Right Shift** (rebindable Click GUI key) or run `/rot`.
-
-Each green push to `development` replaces both playtest files.
+These are **playtest builds**, not approved public Modrinth or CurseForge releases. Automated packaging checks do not establish server-rule compliance or complete gameplay validation. The [Lite release audit](https://github.com/rot-tools/Rot-Client/blob/development/docs/MODRINTH_LITE_RELEASE.md) tracks what remains.
 
 ## This wiki
 
-These pages are the public player guide. Source of truth for code is the [repository](https://github.com/rot-tools/Rot-Client). The living engineering roadmap stays local (Excel / Obsidian) and is not this wiki.
-
-| Page | What it is |
+| Page | What it covers |
 | --- | --- |
-| [[Which JAR]] | Rot Client vs Rot Client+ |
-| [[Install]] | Fabric, JAR, Java 25 |
-| [[Playtest]] | Where testers get the JARs |
-| [[In game]] | Dashboard, Visuals, modules |
-| [[Features]] | Catalog groups (110 legit / 131 Plus) |
-| [[Commands]] | `/rot` |
-| [[Privacy]] | What stays on your machine |
-| [[Contributing]] | `development` vs `main` |
-| [[Community]] | Q&A, Ideas, and the other Discussion categories |
-| [[Roadmap]] | Honest public status |
+| [[Which JAR]] | Lite and Plus edition boundaries |
+| [[Install]] | Version-specific installation |
+| [[Playtest]] | Downloads and validation status |
+| [[In game]] | Dashboard and controls |
+| [[Features]] | Current catalog overview |
+| [[Commands]] | `/rot` commands |
+| [[Privacy]] | Local data |
+| [[Contributing]] | Source branches and builds |
+| [[Community]] | Discussion and support |
+| [[Roadmap]] | Public status |
 
-[Discord](https://discord.gg/8UpMfvZugq) · [Issues](https://github.com/rot-tools/Rot-Client/issues) · [Discussions](https://github.com/rot-tools/Rot-Client/discussions) · [README](https://github.com/rot-tools/Rot-Client#readme)
+[Repository](https://github.com/rot-tools/Rot-Client) · [Discussions](https://github.com/rot-tools/Rot-Client/discussions) · [Discord](https://discord.gg/8UpMfvZugq)

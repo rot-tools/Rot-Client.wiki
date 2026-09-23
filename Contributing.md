@@ -1,24 +1,14 @@
 # Contributing
 
-Public development is [rot-tools/Rot-Client](https://github.com/rot-tools/Rot-Client).
+Source is at [rot-tools/Rot-Client](https://github.com/rot-tools/Rot-Client). Keep changes for each Minecraft target on the matching branch.
 
 | Branch | Purpose |
 | --- | --- |
-| `development` | Integration. Feature work merges here. Both playtest JARs publish from here. |
-| `main` | Stable, tested releases only |
-| `feature/<name>` / `fix/<name>` | One task, branched from `development` |
+| `development` | Minecraft 26.2 integration; publishes the rolling Lite/Plus playtest |
+| `release/26.1.2` | Minecraft 26.1.2 Lite playtest |
+| `port/26.3` | Minecraft 26.3 Lite/Plus playtest |
+| `main` | Stable, runtime-tested releases only |
 
-Do not land feature work on `main`. Open pull requests **into `development`**.
+Open a pull request into the branch for the intended Minecraft target. Keep version-specific code changes out of other target branches. See [branching guide](https://github.com/rot-tools/Rot-Client/blob/development/docs/BRANCHING.md).
 
-See [docs/BRANCHING.md](https://github.com/rot-tools/Rot-Client/blob/development/docs/BRANCHING.md) and [CONTRIBUTING.md](https://github.com/rot-tools/Rot-Client/blob/development/CONTRIBUTING.md).
-
-Java 25, Fabric Loader `0.19.3`, Fabric API `0.155.2+26.2`. Use the Gradle wrapper.
-
-```powershell
-.\gradlew.bat test testPlus --rerun-tasks --console=plain
-.\gradlew.bat compileClientJava compilePlusJava compilePlusClientJava --console=plain
-git diff --check
-.\gradlew.bat clean build --console=plain
-```
-
-A green build is not in-game proof. Do not commit tokens, `rotclient-dev.local.json`, or personal machine paths.
+Build with Java 25 and the Gradle wrapper. Run shared and Plus tests where that edition exists, client compilation, `git diff --check`, and `clean build`. A green build does not replace separate in-game testing. Never commit tokens, local runtime configs, or personal paths.
