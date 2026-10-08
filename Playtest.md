@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-mining-state](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-mining-state) | Lite and Plus | 2.0.4 mining observation candidate. New gameplay testing remains open. Earlier UI fixes were owner-tested. |
+| 26.3 | [playtest-26.3-market-automation](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-market-automation) | Lite and Plus | 2.0.5 market candidate. Shared passive variants and Plus-only trading. Controlled transactions remain pending. |
 
 Future maintenance targets 26.3 only, for both editions. Older-version artifacts
 are retained and are not rebuilt or reinstalled by this follow-up.
@@ -46,3 +46,17 @@ upstream modules remain open. See the [follow-up and manual checklist](https://g
 ## Upstream compatibility candidate (2026-10-08)
 
 All three targets have Lite and Plus candidates: 2.0.2 on 26.2/26.3 and 2.1.1 on 26.1.2. Current source/release/license comparisons for ten requested mods are pinned. Terminal state/click queues, Slayer spawn/dagger handling, Pet/commission observations and API retry behavior were repaired. New gameplay validation remains pending; existing canonical mining quantities are unchanged. See [scope, provenance and remaining work](https://github.com/rot-tools/Rot-Client/blob/development/docs/UPSTREAM_REFRESH_2026-10-08.md).
+
+
+## 26.3 market candidate (2026-10-08)
+
+2.0.5 adds rarity/reforge filters and bounded NBT upgrade comparisons to both editions.
+Plus alone has Trading Setup (`/rot markettrading`), live-Purse percentage/retained cash,
+per-trade/recorded-total budgets, opt-in AH BIN and Bazaar order/offer flows, persistent
+uncertain intents and observed known-cost gross profit before sales tax. Defaults are off
+and zero budgets. Pins/checked watches authorize targets. Unknown identity, menus, price,
+funds, context and manipulation-risk references prevent a purchase. Esc or the stop command
+halts trading. No runtime transaction is claimed from source fixtures or automated tests.
+
+Local validation: 2,513 shared + 275 Plus tests, dual build and both edition verifiers pass.
+See [behavior, limits and controlled checklist](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MARKET_TRADING_2026-10-08.md).

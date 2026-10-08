@@ -27,6 +27,7 @@ Automated tests are not runtime Complete.
 | Canonical Current Session + Resume/Bazaar crash | Complete (M0) |
 | Mining gemstone matrix / Gemstone Spread (M1) | Paused |
 | Dungeon / Slayer / combat playtest (M5) | In Progress (wired; Minecraft playtest pending) |
+| 26.3 Market Watch variants and Plus trading | Ready for Runtime Test (experimental; transactions pending) |
 | GitHub Wiki | This guide |
 
 ## Testers
