@@ -7,7 +7,7 @@ Three Minecraft targets have separate playtest downloads. Each target now has Li
 Active maintenance now targets **Minecraft 26.3 Lite and Plus only**. Older
 downloads remain available; updates are no longer backported unless requested.
 
-These are **playtest builds**, not approved public Modrinth or CurseForge releases. Automated packaging checks do not establish server-rule compliance or complete gameplay validation. The [Lite release audit](https://github.com/rot-tools/Rot-Client/blob/development/docs/MODRINTH_LITE_RELEASE.md) tracks what remains.
+These are **playtest builds**, not approved public Modrinth or CurseForge releases. Automated packaging checks do not establish server-rule compliance or complete gameplay validation. The [Lite release audit](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MODRINTH_LITE_RELEASE.md) tracks what remains.
 
 ## This wiki
 

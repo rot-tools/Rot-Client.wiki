@@ -6,7 +6,7 @@ Use Java 25, a Fabric Loader for your Minecraft version, and the matching Fabric
 | --- | --- | --- | --- |
 | 26.1.2 | `RotClient-2.1.1+mc26.1.2.jar` | `RotClientPlus-2.1.1+mc26.1.2.jar` | `0.155.3+26.1.2` |
 | 26.2 | `RotClient-2.0.2+mc26.2.jar` | `RotClientPlus-2.0.2+mc26.2.jar` | `0.155.2+26.2` |
-| 26.3 | `RotClient-2.0.3+mc26.3.jar` | `RotClientPlus-2.0.3+mc26.3.jar` | `0.160.5+26.3` |
+| 26.3 | `RotClient-2.0.4+mc26.3.jar` | `RotClientPlus-2.0.4+mc26.3.jar` | `0.160.5+26.3` |
 
 Active maintenance covers **26.3 Lite and Plus only**. Older rows are retained
 downloads; their source branches are not receiving automatic backports.

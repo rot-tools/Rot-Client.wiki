@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-upstream-followup](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-upstream-followup) | Lite and Plus | 2.0.3 terminal/Pet/cocoon/navigation candidate. Automated checks pass; new gameplay testing remains open. Earlier UI fixes were owner-tested. |
+| 26.3 | [playtest-26.3-mining-state](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-mining-state) | Lite and Plus | 2.0.4 mining observation candidate. New gameplay testing remains open. Earlier UI fixes were owner-tested. |
 
 Future maintenance targets 26.3 only, for both editions. Older-version artifacts
 are retained and are not rebuilt or reinstalled by this follow-up.
@@ -21,7 +21,21 @@ These additions need controlled Minecraft testing. Pet XP requires an observed s
 
 See [implementation and test checklist](https://github.com/rot-tools/Rot-Client/blob/development/docs/MINING_HUD_FIXES.md).
 
-## 26.3 follow-up (2026-10-08)
+## 26.3 mining observation repairs (2026-10-08)
+
+The 2.0.4 candidate repairs cached Pickobulus countdowns and scoped ability
+lore, Sky Mall current-effect observations/expiry and HOTM hint-only mode.
+Plus Puzzler validates the ten-arrow challenge and its floor marker; estimated
+Pickobulus previews invalidate stale tool/location/tracker contexts and apply
+bounded scans. No preview counts credit canonical mining quantities.
+Controlled Minecraft validation and exact server-geometry evidence remain
+open. See the [implementation and manual checklist](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MINING_STATE_FIXES_2026-10-08.md).
+
+Java 25 build, 2,508 shared + 251 Plus tests, both JAR verifiers and diff checks
+pass; no test failures, errors or skips. Automated checks do not establish
+runtime correctness or a public Lite release approval.
+
+## Preceding 26.3 follow-up (2026-10-08)
 
 The 2.0.3 candidate adds per-menu Rubix goals, server-state guarded terminal
 acknowledgements, Pets-menu authority across pages/searches, a bounded local
