@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-market-automation](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-market-automation) | Lite and Plus | 2.0.5 market candidate. Shared passive variants and Plus-only trading. Controlled transactions remain pending. |
+| 26.3 | [playtest-26.3-dungeon-ui](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-dungeon-ui) | Lite and Plus | 2.0.6 dashboard/map candidate. 2,519 shared + 279 Plus tests pass. Gameplay/full dungeon audit and prior controlled trading remain pending. |
 
 Future maintenance targets 26.3 only, for both editions. Older-version artifacts
 are retained and are not rebuilt or reinstalled by this follow-up.
@@ -60,3 +60,13 @@ halts trading. No runtime transaction is claimed from source fixtures or automat
 
 Local validation: 2,513 shared + 275 Plus tests, dual build and both edition verifiers pass.
 See [behavior, limits and controlled checklist](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MARKET_TRADING_2026-10-08.md).
+
+## 26.3 dashboard and map candidate (2026-10-08)
+
+Display categories share Display & Interface, and module/HUD drawers have local settings search.
+Current Session explains active time, estimated value and tracker selection; source filters change
+only the full-width item lists. Plus corrects signed map coordinates, stale calibration and ambiguous
+party-marker identities. See [[Session Stats]] and the [manual checklist](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/DASHBOARD_DUNGEON_2026-10-08.md).
+Full dungeon audit and conditional Minister boss timings remain open.
+
+Roster follow-up adapts Odin BSD tab grammar with retained attribution. Rank/class-level tokens and party-chat narratives cannot become dungeon teammates.
