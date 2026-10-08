@@ -4,9 +4,11 @@ Rot Client **Lite** (`rotclient`) and Rot Client+ (`rotclientplus`) are separate
 
 | Minecraft | Lite | Plus |
 | --- | --- | --- |
-| 26.1.2 | `RotClient-2.1.0+mc26.1.2.jar` | Not distributed |
-| 26.2 | `RotClient-2.0.1+mc26.2.jar` | `RotClientPlus-2.0.1+mc26.2.jar` |
-| 26.3 | `RotClient-2.0.1+mc26.3.jar` | `RotClientPlus-2.0.1+mc26.3.jar` |
+| 26.1.2 | `RotClient-2.1.1+mc26.1.2.jar` | `RotClientPlus-2.1.1+mc26.1.2.jar` |
+| 26.2 | `RotClient-2.0.2+mc26.2.jar` | `RotClientPlus-2.0.2+mc26.2.jar` |
+| 26.3 | `RotClient-2.0.3+mc26.3.jar` | `RotClientPlus-2.0.3+mc26.3.jar` |
+
+Future maintenance targets 26.3 only. Older downloads remain available unchanged.
 
 The current 26.2/26.3 catalog has **83 Lite** and **135 Plus** parent modules. The entire Dungeons catalog group is temporarily Plus-only, including the full dungeon runtime and puzzle logic. Trajectories, World Scanner, Diana, Mob Highlight, Auto Sprint, Experiment Solver, terminal simulator, and other reviewed assists are also Plus-only. Lite retains some inert compatibility classes and some shared policies; the [release audit](https://github.com/rot-tools/Rot-Client/blob/development/docs/MODRINTH_LITE_RELEASE.md) explains why Lite is still **not approved for public Modrinth or CurseForge submission**. Do not interpret a hidden catalog option as proof that no related code remains in the JAR.
 

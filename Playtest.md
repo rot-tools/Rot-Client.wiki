@@ -4,7 +4,10 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-upstream-refresh) | Lite and Plus | Automated checks passed; owner confirmed the reported 26.3 UI fixes in Minecraft. Wider gameplay testing remains open. |
+| 26.3 | [playtest-26.3-upstream-followup](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-upstream-followup) | Lite and Plus | 2.0.3 terminal/Pet/cocoon/navigation candidate. Automated checks pass; new gameplay testing remains open. Earlier UI fixes were owner-tested. |
+
+Future maintenance targets 26.3 only, for both editions. Older-version artifacts
+are retained and are not rebuilt or reinstalled by this follow-up.
 
 Each release includes playable JARs and `SHA256SUMS.txt`. Download **one edition for your exact Minecraft version**, verify its checksum, and enable only that edition in Prism. The rolling 26.2 `playtest` assets are replaced after green pushes to `development`; the version-specific releases have their own tags.
 
@@ -17,6 +20,14 @@ Pet/commission parsing, SkyMall and HOTM hints, public Dwarven waypoints, and th
 These additions need controlled Minecraft testing. Pet XP requires an observed server progress row. Pickobulus geometry, cooldown modifiers, and complete gemstone/non-target area accounting are not verified; preview counts never credit the session ledger. The waypoint list contains 22 verified public anchors and is not complete coverage of every modern sub-area.
 
 See [implementation and test checklist](https://github.com/rot-tools/Rot-Client/blob/development/docs/MINING_HUD_FIXES.md).
+
+## 26.3 follow-up (2026-10-08)
+
+The 2.0.3 candidate adds per-menu Rubix goals, server-state guarded terminal
+acknowledgements, Pets-menu authority across pages/searches, a bounded local
+cocoon/restart ownership chain and optional public commission destinations.
+Existing mining quantities remain authoritative. New runtime tests and wider
+upstream modules remain open. See the [follow-up and manual checklist](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/UPSTREAM_FOLLOWUP_2026-10-08.md).
 
 ## Upstream compatibility candidate (2026-10-08)
 
