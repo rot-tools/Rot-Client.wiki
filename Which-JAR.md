@@ -8,7 +8,7 @@ each declares incompatibility with the other. Match the Minecraft suffix.
 | --- | --- | --- |
 | 26.1.2 (historical) | `RotClient-2.1.1+mc26.1.2.jar` | `RotClientPlus-2.1.1+mc26.1.2.jar` |
 | 26.2 (historical) | `RotClient-2.0.2+mc26.2.jar` | `RotClientPlus-2.0.2+mc26.2.jar` |
-| 26.3 (maintained) | `RotClient-2.0.9+mc26.3.jar` | `RotClientPlus-2.0.9+mc26.3.jar` |
+| 26.3 (maintained) | `RotClient-2.0.10+mc26.3.jar` | `RotClientPlus-2.0.10+mc26.3.jar` |
 
 Current catalogs: **83 Lite / 135 Plus** parents. The complete dungeon group,
 runtime, puzzle/data implementations and new Simon/TP/map-cache/scan policies

@@ -19,3 +19,5 @@
 * [[Session Stats]]
 
 * [[Dungeon Scans]]
+
+* [[Dashboard Purchases]]
