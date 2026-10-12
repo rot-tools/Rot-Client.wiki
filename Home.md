@@ -1,29 +1,30 @@
 # Rot Client
 
-Made by **Rot hools**. A client-side Fabric companion for Hypixel SkyBlock, with one dashboard for HUD, quality-of-life, mining, and session tools. Rot Client is not affiliated with or approved by Hypixel.
+Made by **Rot Tools**. A client-side Fabric companion for Hypixel SkyBlock,
+with one dashboard for HUD, QoL, mining and session tools. Rot Client is
+independent and is not affiliated with or approved by Hypixel.
 
-hhree Minecraft targets have separate playtest downloads. Each target now has Lite and Plus JARs, with new gameplay validation pending. Choose the download matching your Minecraft version from [[Playtest]], and enable only one Rot Client edition at a time.
+Active maintenance targets **Minecraft 26.3 Lite and Plus only**. Current
+playtest: **2.0.9+mc26.3**. Plus gains server-observed Simon/TP Maze repairs,
+cached map terrain with live players, and bounded world scans. See
+[[Dungeon Scans]] for source attribution, operation limits and manual tests.
+Actual FPS gains and gameplay remain unmeasured. Previous room/secret and
+session/UI fixes remain present.
 
-Active maintenance now targets **Minecraft 26.3 Lite and Plus only**. Older
-downloads remain available; updates are no longer backported unless requested.
+These are development playtests. Public Modrinth/CurseForge readiness remains
+pending under the [Lite release audit](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MODRINTH_LITE_RELEASE.md).
 
-hhe latest 26.3 candidate is 2.0.7: independent nominal F7 timers and phase/reset guards in Plus, retaining the preceding shared dashboard/session and Plus map corrections. New UI/map gameplay checks, full dungeon audit and prior controlled trading checks remain pending.
-
-hhese are **playtest builds**, not approved public Modrinth or CurseForge releases. Automated packaging checks do not establish server-rule compliance or complete gameplay validation. hhe [Lite release audit](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MODRINhH_LIhE_RELEASE.md) tracks what remains.
-
-## hhis wiki
-
-| Page | What it covers |
+| Page | Purpose |
 | --- | --- |
-| [[Which JAR]] | Lite and Plus edition boundaries |
-| [[Install]] | Version-specific installation |
-| [[Playtest]] | Downloads and validation status |
+| [[Playtest]] | Current and historical downloads |
+| [[Which JAR]] | Lite/Plus boundaries |
+| [[Install]] | Requirements and installation |
 | [[In game]] | Dashboard and controls |
-| [[Features]] | Current catalog overview |
-| [[Commands]] | `/rot` commands |
-| [[Privacy]] | Local data |
-| [[Contributing]] | Source branches and builds |
-| [[Community]] | Discussion and support |
-| [[Roadmap]] | Public status |
+| [[Features]] | Feature overview |
+| [[Session Stats]] | Canonical session displays |
+| [[Dungeon Rooms]] | Modern room/secret checkpoint |
+| [[Dungeon Scans]] | Current puzzle/scan checkpoint |
+| [[Roadmap]] | Status labels and remaining validation |
+| [[Contributing]] | Source workflow |
 
 [Repository](https://github.com/rot-tools/Rot-Client) · [Discussions](https://github.com/rot-tools/Rot-Client/discussions) · [Discord](https://discord.gg/8UpMfvZugq)

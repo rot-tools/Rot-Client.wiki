@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-dungeon-rooms](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-dungeon-rooms) | Lite and Plus | 2.0.8 modern room/secret candidate. 2,519 shared + 301 Plus tests pass. Gameplay, Party Finder backend/schema and wider dungeon audit remain pending. |
+| 26.3 | [playtest-26.3-dungeon-scans](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-dungeon-scans) | Lite and Plus | 2.0.9 bounded scan/server-observed puzzle candidate. Current test baseline is listed in [[Dungeon Scans]]. Gameplay/FPS, Party Finder backend/schema and broader audit remain pending. |
 
 Future maintenance targets 26.3 only, for both editions. Older-version artifacts
 are retained and are not rebuilt or reinstalled by this follow-up.
@@ -76,3 +76,7 @@ Roster follow-up adapts Odin BSD tab grammar with retained attribution. Rank/cla
 2.0.7 corrects tick durations and independent countdowns: Storm Pad/Lightning/PY coexist, Storm death/Core opening clear old entries, duplicates cannot extend deadlines and context loss resets them. Times marked ~ are nominal wall-clock estimates; current conditional boss speeds remain unverified. See the [F7 checklist](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/DUNGEON_TIMERS_2026-10-08.md).
 
 Pad/Goldor nominal cycles remain anchored until phase change. Odin/Noamm/Blade/SkyHanni behavior comparisons are documented; PY values differ and require runtime evidence.
+
+## Current dungeon scan / solver checkpoint
+
+See [[Dungeon Scans]] for bounded scans, server-confirmed Simon, verified TP Maze evidence and the controlled playtest list. Previous checkpoints remain historical records.

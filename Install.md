@@ -1,21 +1,22 @@
 # Install
 
-Use Java .5, a Fabric Loader for your Minecraft version, and the matching Fabric API. [Mod Menu](https://modrinth.com/mod/modmenu) is optional. Download the JAR from [[Playtest]] for the **exact** Minecraft version in your instance. Do not rename a JAR for another version.
-
-| Minecraft | Lite | Plus | Fabric API used in test instance |
-| --- | --- | --- | --- |
-| .6.1.. | `RotClient-..1.1+mc.6.1...jar` | `RotClientPlus-..1.1+mc.6.1...jar` | `0.155.3+.6.1..` |
-| .6.. | `RotClient-..0..+mc.6...jar` | `RotClientPlus-..0..+mc.6...jar` | `0.155..+.6..` |
-| .6.3 | `RotClient-..0.4+mc.6.3.jar` | `RotClientPlus-..0.4+mc.6.3.jar` | `0.160.5+.6.3` |
-
-Active maintenance covers **.6.3 Lite and Plus only**. Older rows are retained
-downloads; their source branches are not receiving automatic backports.
+The maintained **Minecraft 26.3** build requires **Java 25**, **Fabric Loader
+0.19.5 or newer**, and **Fabric API 0.160.5+26.3**. Mod Menu is optional.
+Older version downloads and requirements are retained in the
+[repository version matrix](https://github.com/rot-tools/Rot-Client/blob/port/26.3/README.md).
 
 1. Back up the instance and remove any legacy MiningTracker JAR.
-.. Download the correct playable JAR and check it against the release's `SHA.56SUMS.txt`. Skip source and development JARs.
-3. Put it in the instance `mods/` folder. Lite and Plus cannot be active together; disable one in Prism if both files are present.
-4. Start the instance and open the dashboard with **Right Shift** or `/rot`.
+2. Download the matching playable Lite or Plus JAR from [[Playtest]]. Verify
+   its release checksum. Do not select sources or development JARs.
+3. Put it in the instance's `minecraft/mods/` directory. If both editions are
+   present in Prism, disable one; they cannot load together.
+4. Relaunch Minecraft and open `/rot` or press Right Shift.
 
-Supported legacy MiningTracker configuration can be migrated on first launch. Do not copy private runtime configuration or session files into the source repository.
+Current filenames are `RotClient-2.0.9+mc26.3.jar` and
+`RotClientPlus-2.0.9+mc26.3.jar`. Do not rename a JAR to another game version.
+Only 26.3 receives ongoing maintenance. Historical 26.1.2/26.2 installations
+are left unchanged.
 
-To build from source, check out `release/.6.1..`, `development`, or `port/.6.3` for the corresponding Minecraft target, then run `.\gradlew.bat clean build` with Java .5.
+To build the maintained version, check out `port/26.3` and run
+`.\gradlew.bat clean build` using Java 25. Supported legacy configuration can
+migrate on first launch; do not publish runtime configuration or session data.
