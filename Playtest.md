@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-f7-timers](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-f7-timers) | Lite and Plus | 2.0.7 F7 timer candidate. 2,519 shared + 284 Plus tests pass. Gameplay/full dungeon audit and prior controlled trading remain pending. |
+| 26.3 | [playtest-26.3-dungeon-rooms](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-dungeon-rooms) | Lite and Plus | 2.0.8 modern room/secret candidate. 2,519 shared + 301 Plus tests pass. Gameplay, Party Finder backend/schema and wider dungeon audit remain pending. |
 
 Future maintenance targets 26.3 only, for both editions. Older-version artifacts
 are retained and are not rebuilt or reinstalled by this follow-up.
