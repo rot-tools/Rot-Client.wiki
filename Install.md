@@ -12,8 +12,8 @@ Older version downloads and requirements are retained in the
    present in Prism, disable one; they cannot load together.
 4. Relaunch Minecraft and open `/rot` or press Right Shift.
 
-Current filenames are `RotClient-2.0.10+mc26.3.jar` and
-`RotClientPlus-2.0.10+mc26.3.jar`. Do not rename a JAR to another game version.
+Current filenames are `RotClient-2.0.11+mc26.3.jar` and
+`RotClientPlus-2.0.11+mc26.3.jar`. Do not rename a JAR to another game version.
 Only 26.3 receives ongoing maintenance. Historical 26.1.2/26.2 installations
 are left unchanged.
 

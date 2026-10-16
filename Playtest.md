@@ -4,7 +4,7 @@
 | --- | --- | --- | --- |
 | 26.1.2 | [playtest-26.1.2-upstream-refresh](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.1.2-upstream-refresh) | Lite and first Plus candidate | Automated build and edition checks passed; Minecraft gameplay test pending. |
 | 26.2 | [playtest](https://github.com/rot-tools/Rot-Client/releases/tag/playtest) | Lite and Plus | Automated build and edition checks passed; current edition split needs separate gameplay testing. |
-| 26.3 | [playtest-26.3-dashboard-purchases](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-dashboard-purchases) | Lite and Plus | 2.0.10 dashboard/settings and buy-only market. 2,533 shared +364 Plus tests and both verifiers pass. Live UI/gameplay, market transactions and FPS pending; see [[Dashboard Purchases]]. |
+| 26.3 | [playtest-26.3-autism-utilities](https://github.com/rot-tools/Rot-Client/releases/tag/playtest-26.3-autism-utilities) | Lite and Plus | 2.0.11 adds eight AUTISM utility surfaces to Plus. 2,536 shared +382 Plus tests and both verifiers pass. Runtime/FPS and complete feature parity pending; see [[AUTISM Utilities]]. |
 
 Future maintenance targets 26.3 only, for both editions. Older-version artifacts
 are retained and are not rebuilt or reinstalled by this follow-up.
