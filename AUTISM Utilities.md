@@ -1,92 +1,76 @@
-# AUTISM Client utilities port for 26.3
+# AirJump and AutoTool for Minecraft 26.3
 
-`2.0.11+mc26.3` adds eight opt-in module surfaces to Rot Client+. Lite keeps
-84 catalog parents; Plus has 144. These are adapted implementations from the
-owner-provided AUTISM Client 5.0 source snapshot, with explicit GPL origin
-comments. The entire upstream client is not imported.
+Version `2.0.12+mc26.3` extends the [previous eight utility ports](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/AUTISM_PORT_2026-10-16.md)
+with AirJump and completes the deferred AutoTool inventory/delay controls.
+Lite retains 84 catalog parents, MIT licensing and no AUTISM implementation.
+Plus has 145 parents and remains GPL-3.0-only. Search `autism` in Plus.
 
-## Implemented in this checkpoint
+AirJump has JumpFreely, DoubleJump and GhostBlock modes. Repeated jumps retain
+the normal ten-tick jump delay. DoubleJump permits one airborne jump per landing.
+GhostBlock supports downward movement at the block-height plane beneath the
+local player while Jump is held, with the upstream speed-dependent 300–900 ms
+release grace. The 26.3 adapter modifies the final local collision result instead
+of changing blocks or individual vanilla/Lithium collision sweepers. Other players,
+world data, upward motion and horizontal collision results are preserved.
+GUI, world/player changes, death, riding, fluids, flying and Free Camera clear or
+suspend the behavior. Server correction is possible and requires runtime testing.
 
-| Plus module | Settings and behavior | Limits |
-| --- | --- | --- |
-| SafeWalk | Look-down threshold, ledge distance, min/max hold; collision probe and three-clear-tick release | On foot, on ground; no GUI/Free Camera |
-| Parkour | One-tick jump at a predicted ledge while moving | On foot, not sneaking/flying/riding; physical jump preserved |
-| Sneak | Vanilla input or outgoing packet mode | Transition release, no per-tick packet flood; reset on context loss |
-| NoInteract | Block mining/use and entity use/attack lists, whitelist/blacklist, hand, named/baby filters | Normal game-mode actions and direct client-thread packets; no world reads on network workers. The upstream unused Friends flag is not exposed |
-| AutoTool (Hotbar) | Delay, durability, Silk Touch, sneak requirement, switch-back and restore delay | Nine hotbar slots only; manual slot changes cancel ownership until release. Inventory swaps and upstream randomized delay remain pending |
-| AutoSign | Four text lines, existing-text opt-in, automatic Done | Pixel-width trim; normal editor submission on the next tick. Market automation owns its sign entry |
-| FreeLook | Front/back perspective, pitch limits, hold/toggle key | Enable module to arm a hold bind; unbound uses dashboard toggle. Free Camera takes precedence; original perspective restored on release/context loss |
-| AirPlace | Range, guide, fill and color; use held main-hand block or offhand block with empty main hand | One normal game-mode placement attempt per four ticks; no mining/GUI/Free Camera/market conflict. Loaded replaceable target only. Server acceptance is authoritative |
+AutoTool's new **Consider Inventory** and **Vary Delays** controls default off,
+preserving existing users' hotbar-only fixed-delay settings. Inventory mode scans
+at most 36 slots when a mining target becomes eligible. It resolves menu slots
+by player-inventory identity, uses one normal number-key SWAP with an empty
+cursor, and permits at most one such swap per continuous mining session.
+The tool remains in the hotbar; **Switch Back restores selected-slot position
+only**. Manual slot changes/container actions, other active equip controllers,
+menus, market automation and observed item/server corrections cancel ownership.
+There is no blind retry or automatic inverse swap. Vanilla local click prediction
+is not described as a server acknowledgement. Optional delay variation uses the
+upstream distribution, bounded to 1000 ms and sampled once per action.
 
-Search `autism` in the Plus dashboard to find these modules. Every parent is
-off and every bind is empty by default. Settings persist in the existing
-opaque Plus config slot. Reset touches only the selected module. None of
-these paths pre-credits Mining Tracker quantities.
+Neither feature writes mining quantities, changes History schemas, scans dungeon
+rooms or imports upstream login/account, LAN/MQTT or multi-client services.
+Source pin, reviewed file hashes and GPL attribution are in
+[SOURCE.json](https://github.com/rot-tools/Rot-Client/blob/port/26.3/licenses/plus/SOURCE.json). The official source commit is
+[`cb6910b`](https://github.com/AutismDevelopment/Autism-Client/tree/cb6910b424f8b101b918c822ab66e865c58567cb).
+The installed Lithium 0.26.1 movement mixin replaces the inner collision solver,
+not `Entity.collide`; its bytecode was inspected. This is compatibility evidence,
+not an applied-mixin or Minecraft runtime test.
 
-The shared dashboard also stops applying the 24-character display-name limit
-to every text field; registry lists/macros can use up to 2048 UTF-16 units.
-Name Hider keeps its original limit. Fractional numeric slider steps remain
-visible in the readout, including AirPlace range and SafeWalk edge distance.
+The nine adapted modules are SafeWalk, Parkour, Sneak, NoInteract, AutoTool,
+AutoSign, FreeLook, AirPlace and AirJump. The previous utility behavior and
+checklist are linked above. Download both editions from [[Playtest]].
 
-## License and corresponding source
+## Validation
 
-The original/Lite source remains MIT. The **combined Plus distribution** from
-this checkpoint is **GPL-3.0-only**. Full GPL text, original MIT notice, upstream
-credits and source hashes are packaged in Plus. GPL implementation/classes
-and GPL notice resources are absent from the Lite JAR. See [third-party
-notices](https://github.com/rot-tools/Rot-Client/blob/port/26.3/THIRD_PARTY.md) and `licenses/plus/SOURCE.json`.
+Policy tests cover jump consumption/rearming, mode and clock resets, grace
+boundaries, negative-height collision clipping, inventory bounds/tie preferences,
+durability/Silk Touch fallback, swap budgets/cancellation, delay bounds and config
+migration. Descriptor tests check actual 26.3 methods/fields. Both built JARs
+are checked for license and edition leakage. See PROJECT_STATE for full results.
 
-The corresponding modified implementation, resources and Gradle build scripts
-are in the Git tag of each release; GitHub's source archive contains them.
-Build with Java 25 and `./gradlew clean build`. No upstream accounts, tokens,
-login providers, LAN/MQTT services or client entrypoint are imported.
+## Manual playtest
 
-Local validation: **2,536 shared +382 Plus tests**, zero failures/errors/skips;
-Java25 clean build and both JAR verifiers pass.
+1. Launch Lite alone. Recheck dashboard, inventory, mining and sessions. No
+   AUTISM modules should appear. Then launch Plus alone and search `autism`.
+2. Save/reset AirJump's mode and bind. Test each mode over normal blocks,
+   slabs, edges and empty sections with Lithium enabled, then without Lithium.
+   DoubleJump must stop after one airborne jump and rearm after landing.
+3. Release Jump, disable the module, open a GUI, change worlds, die, ride,
+   enter fluids, fly and use Free Camera. No support/jump state should remain.
+   Check server corrections and other-player movement on the controlled server.
+4. Test AutoTool with inventory mode off, then on. Cover Silk Touch, low durability,
+   hotbar ties, empty/full inventory, varied delay, and one-swap-per-mining-session.
+   Confirm Switch Back restores selection only and leaves the moved tool in place.
+5. Manually scroll/change slots, open/click a menu, interrupt with wardrobe/pet/
+   equipment/market actions, and provoke a rejected swap. It must stop without
+   retrying, moving cursor contents or attempting an inverse swap.
+6. Recheck the previous eight ports and dungeon/market workflows. Measure frame
+   times before making performance claims. Gameplay validation remains pending.
 
-Download both matching editions from [[Playtest]].
+The [inventory](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/reports/AUTISM_CLIENT_INVENTORY.md) now records 9 adapted module
+surfaces, 13 existing Rot bases awaiting parity review and 54 other unported
+modules. Macro/command systems and Lite public-release checks remain open.
 
-## Validation and remaining work
-
-Automated coverage checks registry matching/empty lists, hand modes, ledge
-release/reset and backward clock, tool choice/durability/Silk Touch, manual
-slot ownership, text bounds, sign existing-text protection, look angles,
-config round-trip/reset, packaged license/edition boundaries and actual 26.3
-mixin method/field descriptors. These checks do not apply the mixins in a
-running game and are not a Minecraft runtime pass.
-
-The [source inventory](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/reports/AUTISM_CLIENT_INVENTORY.md) lists **76 unique
-builtin modules, 40 commands, 98 macro action types and 242 configured mixins**.
-This checkpoint covers eight module surfaces, with AutoTool partial. The
-other 68 are not claimed as ported, including modules with existing Rot
-analogues. Macro/editor, commands, inventory transaction ownership, accounts
-and multi-client services are separate work. Packet floods/crash payloads and
-global protocol size-limit bypasses are not included.
-
-Manual test order:
-
-1. Launch Lite alone: dashboard, search, existing inventory/market HUD, mining
-   and sessions. No AUTISM cards, implementation classes or GPL component.
-2. Launch Plus alone: search `autism`; confirm all eight off, bind/save/reset
-   each module, relaunch and switch profile.
-3. On the controlled server, test ledges/slabs, Parkour pulse and physical jump,
-   both Sneak modes; disable, open GUI, change world and activate Free Camera.
-   Check that sneak/jump never stays held and normal keys remain usable.
-4. Check NoInteract empty lists and both modes, both hands, named/baby entities;
-   verify existing dungeon click protection still works.
-5. Mine with multiple hotbar tools, Silk Touch and low durability. Change slot
-   during the delay/mining/restore delay; the module must not take it back.
-6. Place/edit normal and hanging signs. Check pixel trim, Auto Done off/on and
-   existing text protection. Exercise market search with AutoSign on; its
-   query must remain owned by market automation.
-7. FreeLook front/back, pitch toggle, hold release, GUI/world changes, F5,
-   Camera's front-view restriction and Free Camera interaction. Player yaw and
-   pitch must remain unchanged while looking around.
-8. AirPlace main/offhand rules, guide/color/range, four-tick cadence, denied
-   placements, NoInteract filters and mining/GUI/market guards. The server's
-   observed inventory/block changes remain authoritative.
-9. Recheck existing dungeon/market flows and measure frame times. No runtime
-   or FPS improvement is asserted from automated results.
-
-Public Lite Modrinth/CurseForge publication remains gated by the existing
-[release audit](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MODRINTH_LITE_RELEASE.md); this Plus import does not clear it.
+Automated baseline: **2,536 shared +394 Plus tests**, zero failures/errors/skips,
+Java25 build and both edition verifiers pass. Lite public publication remains
+gated by [the release audit](https://github.com/rot-tools/Rot-Client/blob/port/26.3/docs/MODRINTH_LITE_RELEASE.md).
